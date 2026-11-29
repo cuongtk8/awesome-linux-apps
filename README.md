@@ -38,6 +38,7 @@
 - [Frinika](http://www.frinika.com/) - Free, complete music workstation software.
 - [LMMS](https://github.com/LMMS/lmms) - Free cross-platform music production software. 👏
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
+- [Practice Rack](https://hannes-software.com/practice-rack/) - Offline 16-effect guitar amp simulator, custom WAV IR cabinet loader, and practice looper.
 
 ## Backup
 
