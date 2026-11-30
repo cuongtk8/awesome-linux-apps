@@ -155,6 +155,7 @@
 - [NetBeans](https://netbeans.org/) - Quickly and easily develop desktop, mobile, and web applications with Java.
 - [PyCharm](https://www.jetbrains.com/pycharm/) - Powerful Python IDE for Professional Developers.
 - [Rider](https://www.jetbrains.com/rider/) - Fast and powerful cross-platform .NET IDE.
+- [Trek](https://github.com/dokyit/Trek) - Native desktop app that runs coding agents such as Claude Code, Codex and OpenCode, and local models through Ollama or LM Studio, from one inbox, with per-turn diffs and undo, git worktrees, an editor and a terminal. The Linux build is a preview, as .deb and AppImage. 👏
 - [WebStorm](https://www.jetbrains.com/webstorm/) - The powerful IDE for modern JavaScript development.
 
 ## Image Editors
