@@ -69,6 +69,7 @@
 ## Business
 
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants, with [AGPL source](https://github.com/Posnic/POS) and AppImage and Debian packages. 👏
+- [TransferPricingSheet](https://github.com/hanzili/oecd-irc482-transfer-pricing-iqr-cli) - Offline zero-dependency Node.js CLI for IRC §482 and OECD transfer pricing IQR quartiles, management fee pools, and 22-country CbCR thresholds. 👏
 
 ## Chat
 
