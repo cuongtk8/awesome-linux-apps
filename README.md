@@ -126,6 +126,7 @@
 
 ## Desktop Customization
 
+- [Rexon](https://github.com/wehrwolfmann/rexon) - Desktop environment manager: installs and switches desktops, applies themes, extensions and Wallpaper Engine live wallpapers, and customizes Steam. AppImage and packages for Arch, Debian, Ubuntu, Fedora and openSUSE. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
 ## Game
