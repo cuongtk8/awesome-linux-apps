@@ -126,6 +126,7 @@
 
 ## Desktop Customization
 
+- [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform desktop mascot engine with herds, a sprite studio, and a built-in MCP server for coding agents. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
 ## Game
