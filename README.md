@@ -199,6 +199,7 @@
 - [ocp](https://github.com/mywave82/opencubicplayer) - Music visualizer for various tracked music formats, chiptunes and other formats related to demoscene. 👏
 - [Lollypop](https://gitlab.gnome.org/World/lollypop/) - Modern music player for GNOME. 👏
 - [Rhythmbox](https://github.com/GNOME/rhythmbox) - Music playing application for GNOME. 👏
+- [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Native Rust music player supporting local audio libraries, internet radio, and OpenSubsonic, Jellyfin, and Plex servers. 👏
 
 ## Notes
 
