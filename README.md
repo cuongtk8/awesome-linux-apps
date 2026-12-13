@@ -36,6 +36,7 @@
 - [Audacity](https://github.com/audacity/audacity) - Free, open source, cross-platform software for recording and editing sounds. 👏
 - [Clementine](https://www.clementine-player.org/) -  A cross-platform feature-rich music player.
 - [Frinika](http://www.frinika.com/) - Free, complete music workstation software.
+- [Listenjar](https://listenjar.com/) - Free, open-source podcast app that also plays YouTube, with chapters, transcripts, OPML import/export, and a sleep timer. 👏
 - [LMMS](https://github.com/LMMS/lmms) - Free cross-platform music production software. 👏
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
 
