@@ -176,6 +176,7 @@
 ## Mail
 
 - [Hiri](https://www.hiri.com/) - Linux email client for Exchange and Office 365.
+- [InkMail](https://inkmail.app) - Private email client with unlimited accounts, available on Snapcraft.
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Free, open source, beautiful and fast mail client. 👏
 - [Thunderbird](https://www.thunderbird.net) - Free email application, easy to install and customize.
 
