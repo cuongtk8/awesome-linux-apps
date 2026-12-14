@@ -251,6 +251,7 @@
 
 ## Version Control
 
+- [Adar](https://adargit.com/git-gui-for-linux) - Graphical Git client with per-line staging, worktree tabs and a visual reflog, available as an AppImage or DEB. 👏
 - [Aurees](https://aurees.com/) - Easy, fast and free.
 - [CodeReview](https://github.com/FabriceSalvaire/CodeReview) - Git GUI tool to perform code review. 👏
 - [GitAhead](https://github.com/gitahead/gitahead) - Graphical Git client designed to help you understand and manage your source code history. 👏
