@@ -105,6 +105,7 @@
 - [Oni](https://github.com/onivim/oni) - Modern Modal Editing - powered by Neovim. 👏
 - [Oni2](https://github.com/onivim/oni2) - Native, lightweight modal code editor. 👏
 - [Sublime Text](https://www.sublimetext.com/) - Sophisticated text editor for code, markup and prose.
+- [Textida](https://github.com/nks-hub/textida) - Opens files larger than RAM; has hex, tree, table and Markdown views. 👏
 - [Vim](https://github.com/vim/vim) - Greatly improved version of the good old UNIX editor Vi. 👏
 - [Visual Studio Code](https://github.com/Microsoft/vscode) - Free, open source, powerful and runs everywhere. 👏
 - [Zed](https://zed.dev/) - Fast, modern & open source code editor with focus on performance. 👏
