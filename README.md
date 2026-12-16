@@ -134,6 +134,7 @@
 - [GOG.com](https://www.gog.com/) - Web platform to donwload games.
 - [Humble](https://www.humblebundle.com/) - Platform to buy games bundles.
 - [itch.io](https://itch.io/games/platform-linux) - Platform to buy games.
+- [KChess](https://ketansingrole.github.io/KChess/) - Desktop chess app to play Stockfish or rated games on Lichess, review games with Stockfish and train with Lichess puzzles. 👏
 - [Lutris](https://lutris.net/) - Open Source gaming platform for Linux. 👏
 - [PlayOnLinux](https://www.playonlinux.com) - Support install Windows app and games on Linux. 👏
 - [Portable Linux Games](https://portablelinuxgames.org/) - Collection of a number of Linux games.
