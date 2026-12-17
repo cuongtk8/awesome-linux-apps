@@ -186,6 +186,7 @@
 - [Markdific](https://markdific.com/) - Cross-platform Markdown viewer and editor with WYSIWYG editing, autosave, multiple themes, a live split preview, and export to PDF, Word and HTML.
 - [Marktext](https://marktext.app) - Simple and Elegant Markdown Editor, focused on speed and usability. 👏
 - [Moeditor](https://github.com/Moeditor/Moeditor) - Your all-purpose Markdown editor. 👏
+- [NoteZero](https://github.com/joenayer/notezero) - Sub-1 MiB native Rust GTK 3 Markdown/code reader and text editor with async Find-in-Files and secret masking. 👏
 - [Remarkable](https://github.com/jamiemcg/remarkable) - Open source, lightweight and powerful Markdown editor. 👏
 - [ReText](https://github.com/retext-project/retext) - Simple but powerful editor for Markdown and reStructuredText. 👏
 - [Typora](https://typora.io) - Truly minimal Markdown editor featuring seamless live preview. 
