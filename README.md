@@ -126,6 +126,7 @@
 
 ## Desktop Customization
 
+- [KuroCat](https://github.com/chanke17/KuroCat) - Pure native C++17 & GTK3/Cairo desktop keyboard pet and OBS streaming overlay with X11/Wayland (and UOS/Kylin) support, 2.5D head tracking, gamepad mode, custom skins, and plugins. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
 ## Game
