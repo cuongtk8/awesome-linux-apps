@@ -48,6 +48,7 @@
 - [bup](https://github.com/bup/bup) - Efficient backup system, provide fast incremental saves and global deduplication. 👏
 - [Déjà Dup](https://gitlab.gnome.org/World/deja-dup) - Simple backup tool, hides the complexity of backing up the right way and uses duplicity as the backend. 👏
 - [duplicity](http://duplicity.nongnu.org/) - Encrypted bandwidth-efficient backup using the rsync algorithm.
+- [nodh](https://github.com/uttam-gelot/nodh) - Plain-file backup CLI and desktop app in Rust with BLAKE3 verification and offline search across unplugged drives. 👏
 - [restic](https://github.com/restic/restic) - Fast, secure, efficient backup program. 👏
 - [Timeshift](http://www.teejeetech.in/p/timeshift.html) - Takes incremental snapshots of the file system at regular intervals. 👏
 
