@@ -237,6 +237,7 @@
 
 ## Utilities
 
+- [Crabby](https://crabbyfiles.com/) - Pre-release suite of 19 core desktop apps in pure Rust on its own UI engine, no webview or telemetry; unsigned, per-app gaps documented. 👏
 - [CrossMacro](https://github.com/alper-han/CrossMacro) - Cross-platform mouse and keyboard macro recorder, player, editor, and text expansion tool with Wayland and X11 support. 👏
 - [Cursay](https://github.com/shadoprizm/cursay) - Local-first push-to-talk dictation for Ubuntu that pastes transcribed speech into the active app. 👏
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
