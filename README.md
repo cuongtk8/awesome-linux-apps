@@ -130,6 +130,7 @@
 
 ## Game
 
+- [8th Rank](https://8thrank.app) - Offline chess trainer with lessons, puzzles, games and analysis against Stockfish, and live classes for teachers and students. Available as AppImage, .deb and .rpm. 👏
 - [GameHub](https://github.com/tkashkin/GameHub) - GameHub provides games from multiple game sources and services (Steam, GOG, Humble Bundle, Humble Trove, etc). 👏
 - [GOG.com](https://www.gog.com/) - Web platform to donwload games.
 - [Humble](https://www.humblebundle.com/) - Platform to buy games bundles.
