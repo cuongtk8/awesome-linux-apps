@@ -248,6 +248,7 @@
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
 - [SessionSifu](https://github.com/tpluharik/SessionSifu) - Restores applications, documents, workspaces, and window layouts, with an optional private local visual timeline. 👏
 - [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) - Git-native task and Record store with a shell-friendly CLI: reviewable current state, append-only history, and bounded queries for coding-agent workflows. 👏
+- [Zipp](https://www.zippdesk.com/) - Low-latency 4K remote desktop for Linux desktops, with a headless agent for x86_64 and ARM64 servers, a remote terminal, and file transfer.
 
 ## Version Control
 
