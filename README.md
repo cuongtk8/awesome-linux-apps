@@ -160,6 +160,7 @@
 ## Image Editors
 
 - [DigiKam](https://www.digikam.org/) - Free & Open-source digital photo management application. 👏
+- [DrawMini](https://drawmini.com) - Free browser drawing app with the Windows 11 Paint layout, for Linux, Mac and Chromebook users without Windows. No account and no AI features.
 - [Fotoxx](https://kornelix.net/fotoxx/fotoxx.html) - Free & Open-source photo editing and collection management tool. 👏
 - [GIMP](https://github.com/GNOME/gimp) - Free & Open Source Image Editor. 👏
 - [GrafX2](http://grafx2.chez.com/) - Bitmap paint program inspired by Deluxe Paint on Amiga.
