@@ -46,6 +46,7 @@
 - [backup](https://github.com/backup/backup) - Powerful backup tool distributed using RubyGems. 👏
 - [BackupPC](https://github.com/backuppc/backuppc) - High-performance, enterprise-grade system for backing up to a server's disk. 👏
 - [bup](https://github.com/bup/bup) - Efficient backup system, provide fast incremental saves and global deduplication. 👏
+- [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) - Encrypted backup and virtual drive for S3, SFTP, WebDAV and Google Drive, with files encrypted on your computer before upload. 👏
 - [Déjà Dup](https://gitlab.gnome.org/World/deja-dup) - Simple backup tool, hides the complexity of backing up the right way and uses duplicity as the backend. 👏
 - [duplicity](http://duplicity.nongnu.org/) - Encrypted bandwidth-efficient backup using the rsync algorithm.
 - [restic](https://github.com/restic/restic) - Fast, secure, efficient backup program. 👏
