@@ -72,6 +72,7 @@
 
 ## Chat
 
+- [Alook](https://alook.ai) - Open-source team and community chat app where members can collaborate with local AI agents in shared rooms. 👏
 - [Discord](https://discord.com/) - Free voice and text chat for gamers.
 - [Keybase](https://keybase.io/) - Secure messaging and file-sharing for team collaboration.
 - [Microsoft Teams](https://www.microsoft.com/en-in/microsoft-teams/group-chat-software) - Meet, chat, call, and collaborate in just one place.
