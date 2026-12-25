@@ -237,6 +237,7 @@
 
 ## Utilities
 
+- [Cron Labs](https://protagonistlabs.app/cronlabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Job scheduler with time, file, e-mail and webhook triggers, a visual flow editor, a web interface and a run history. Paid, with a 14-day free trial.
 - [CrossMacro](https://github.com/alper-han/CrossMacro) - Cross-platform mouse and keyboard macro recorder, player, editor, and text expansion tool with Wayland and X11 support. 👏
 - [Cursay](https://github.com/shadoprizm/cursay) - Local-first push-to-talk dictation for Ubuntu that pastes transcribed speech into the active app. 👏
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
