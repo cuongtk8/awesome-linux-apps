@@ -244,6 +244,7 @@
 - [Libre Calculator](https://librecalculator.com) - Topic calculators for web and desktop with worked steps, diagrams and lessons. 👏
 - [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
+- [Net Labs](https://protagonistlabs.app/netlabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Network monitor and firewall that asks before a program connects, with a DNS filter for ads and trackers. Paid, with a 14-day free trial.
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
