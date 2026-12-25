@@ -275,6 +275,7 @@
 - [Miro](https://github.com/pculture/miro) - Beautiful, open-source music and video player that lets you break free! 👏
 - [mpv](https://github.com/mpv-player/mpv) - Free, open source, and cross-platform media player. 👏
 - [OBS Studio](https://github.com/obsproject/obs-studio) - Free and open source software for video recording and live streaming. 👏
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Media player for local files, NAS, Plex, Jellyfin and Emby, available as a Linux x86_64 AppImage.
 - [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr) - Free and open source screen recording is easy to do. 👏
 - [SMPlayer](https://www.smplayer.info/) - Free Media Player with built-in codecs.
 - [VLC](https://github.com/videolan/vlc) - Free and open source cross-platform multimedia player and framework. 👏
