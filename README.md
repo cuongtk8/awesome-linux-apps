@@ -89,6 +89,7 @@
 ## Cloud Storage
 
 - [Dropbox](https://www.dropbox.com) - The best cloud services on Linux.
+- [Files.fm Sync](https://files.fm) - Desktop client that keeps local folders continuously synchronized with your Files.fm account. 👏
 - [Google Drive](https://drive.google.com) - Powerful cloud services by Google.
 - [Mega](https://mega.io/start) - Powerful and Secure Coud Storage.
 - [NextCloud](https://nextcloud.com) - Free, open source cloud storage and collaboration platform.
