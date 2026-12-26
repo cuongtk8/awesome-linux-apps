@@ -127,6 +127,7 @@
 
 ## Desktop Customization
 
+- [Barrette](https://github.com/Leeevai/barrette) - Notch at the top of the screen with now playing, clipboard history, a file shelf, system stats and a launcher. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
 ## Game
