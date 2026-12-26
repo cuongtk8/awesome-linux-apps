@@ -246,6 +246,7 @@
 - [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
+- [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
