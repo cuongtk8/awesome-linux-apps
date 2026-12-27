@@ -72,7 +72,6 @@
 - [Opera](https://www.opera.com) - Fast, secure, easy-to-use and free VPN.
 - [Tor](https://www.torproject.org/) - Contain everything you need to safely browse the internet.
 - [Vivaldi](https://vivaldi.com) - Powerful, personal and flexible browser.
-- [Yandex](https://browser.yandex.com/) - Fast and secure browser.
 - [Zen](https://zen-browser.app) - A brand new cross-platform browser with attractive UI, based on Firefox. 👏
 
 ## Business
@@ -207,7 +206,7 @@
 - [CitrusMail](https://github.com/citrusmail/citrusmail) - Mail, calendar and contacts client for any IMAP, POP3 or JMAP provider. 👏
 - [Hiri](https://www.hiri.com/) - Linux email client for Exchange and Office 365.
 - [InkMail](https://inkmail.app) - Private email client with unlimited accounts, available on Snapcraft.
-- [Mail Labs](https://protagonistlabs.app/maillabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Email client with IMAP and POP accounts in one inbox, mail kept on the computer, undo send, snooze, OpenPGP and calendar sync. 👏
+- [Mail Labs](https://protagonistlabs.app/maillabs/) - Email client with IMAP and POP accounts in one inbox, mail kept on the computer, undo send, snooze, OpenPGP and calendar sync. 👏
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Free, open source, beautiful and fast mail client. 👏
 - [Terndesk](https://terndesk.com) - Fast, keyboard-first email client with a CLI for Gmail, Outlook and IMAP.
 - [Thunderbird](https://www.thunderbird.net) - Free email application, easy to install and customize.
@@ -298,7 +297,7 @@
 - [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven mouse pointer navigation using on-screen grids and Vim-style movement, with experimental X11 support. 👏
 - [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server for headless shell, filesystem, PTY, AT-SPI2/Wayland desktop, and signed-in Chrome automation. 👏
 - [Crabby](https://crabbyfiles.com/) - Pre-release suite of 19 core desktop apps in pure Rust on its own UI engine, no webview or telemetry; unsigned, per-app gaps documented. 👏
-- [Cron Labs](https://protagonistlabs.app/cronlabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Job scheduler with time, file, e-mail and webhook triggers, a visual flow editor, a web interface and a run history. Paid, with a 14-day free trial.
+- [Cron Labs](https://protagonistlabs.app/cronlabs/) - Job scheduler with time, file, e-mail and webhook triggers, a visual flow editor, a web interface and a run history. Paid, with a 14-day free trial.
 - [CrossMacro](https://github.com/alper-han/CrossMacro) - Cross-platform mouse and keyboard macro recorder, player, editor, and text expansion tool with Wayland and X11 support. 👏
 - [Cursay](https://github.com/shadoprizm/cursay) - Local-first push-to-talk dictation for Ubuntu that pastes transcribed speech into the active app. 👏
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
@@ -314,9 +313,10 @@
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) - Captures both sides of online calls and transcribes them locally with Whisper, with no bot joining the call. 👏
 - [Meeting Ringer](https://meetingringer.com/) - Persistent incoming-call calendar alarm for Google Meet, Zoom, and Teams with one-click join and local schedule parsing.
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
-- [Net Labs](https://protagonistlabs.app/netlabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Network monitor and firewall that asks before a program connects, with a DNS filter for ads and trackers. Paid, with a 14-day free trial.
+- [Net Labs](https://protagonistlabs.app/netlabs/) - Network monitor and firewall that asks before a program connects, with a DNS filter for ads and trackers. Paid, with a 14-day free trial.
 - [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
+- [Noviscan](https://noviscan.app/) - Alerts you as soon as an unknown face appears on your IP cameras, with no extra hardware.
 - [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) - Source-build browser extension for local viewing and reading history, with an experimental Linux MPRIS observation script. 👏
