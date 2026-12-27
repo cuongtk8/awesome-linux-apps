@@ -49,6 +49,7 @@
 - [attic](https://github.com/jborg/attic) - Efficient and secure way to backup data. 👏
 - [Back In Time](https://github.com/bit-team/backintime) - Simple backup solution. 👏
 - [backup](https://github.com/backup/backup) - Powerful backup tool distributed using RubyGems. 👏
+- [BackupGrid](https://github.com/Maffiay/backupgrid) - Zero-dependency self-hosted multi-vendor backup audit monitor on Node.js 24 and SQLite with built-in SMTP report parsing and silent 0 KB failure detection. 👏
 - [BackupPC](https://github.com/backuppc/backuppc) - High-performance, enterprise-grade system for backing up to a server's disk. 👏
 - [bup](https://github.com/bup/bup) - Efficient backup system, provide fast incremental saves and global deduplication. 👏
 - [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) - Encrypted backup and virtual drive for S3, SFTP, WebDAV and Google Drive, with files encrypted on your computer before upload. 👏
