@@ -39,6 +39,7 @@
 - [Frinika](http://www.frinika.com/) - Free, complete music workstation software.
 - [Listenjar](https://listenjar.com/) - Free, open-source podcast app that also plays YouTube, with chapters, transcripts, OPML import/export, and a sleep timer. 👏
 - [LMMS](https://github.com/LMMS/lmms) - Free cross-platform music production software. 👏
+- [MicDrop](https://maskarauder.com/micdrop/) - Wi-Fi audio bridge that turns an Android phone or iPhone into a wireless speaker and microphone; the Linux x64 host is experimental. 👏
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
 - [Pinna](https://github.com/saiv0n/pinna) - Battery, noise control and settings for AirPods, with a tray icon and a high quality mic for calls. 👏
 - [Ploq](https://ploq.app) - Music notation app based on MuseScore where several people edit the same score at once, with live cursors. 👏
