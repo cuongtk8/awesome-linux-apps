@@ -310,6 +310,7 @@
 - [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
+- [PinGuin](https://github.com/Rbg4445/linux-pin-tpm) - Experimental PIN login for the KDE lock screen, sudo and passkeys, checked by the TPM 2.0 chip, with the password as fallback. 👏
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
 - [Prowess](https://github.com/fabwaseem/prowess) - Manages skills, MCP servers and plugins for 30 AI coding agents from a desktop app or the terminal. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
