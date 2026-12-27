@@ -213,6 +213,7 @@
 - [Lollypop](https://gitlab.gnome.org/World/lollypop/) - Modern music player for GNOME. 👏
 - [miniam](https://github.com/Wian1977/miniam) - Plays Apple Music in the terminal with true-color album art and a live spectrum. 👏
 - [Rhythmbox](https://github.com/GNOME/rhythmbox) - Music playing application for GNOME. 👏
+- [Zenith](https://github.com/tonieninja/zenith-player) - Unofficial YouTube Music player with synced lyrics, a 15-band equalizer and offline downloads. 👏
 - [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Native Rust music player supporting local audio libraries, internet radio, and OpenSubsonic, Jellyfin, and Plex servers. 👏
 
 ## Notes
