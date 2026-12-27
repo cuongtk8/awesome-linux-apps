@@ -42,6 +42,7 @@
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
 - [Pinna](https://github.com/saiv0n/pinna) - Battery, noise control and settings for AirPods, with a tray icon and a high quality mic for calls. 👏
 - [Ploq](https://ploq.app) - Music notation app based on MuseScore where several people edit the same score at once, with live cursors. 👏
+- [Practice Rack](https://hannes-software.com/practice-rack/) - Offline 16-effect guitar amp simulator, custom WAV IR cabinet loader, and practice looper.
 
 ## Backup
 
