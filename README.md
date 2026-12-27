@@ -283,6 +283,7 @@
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
+- [Rivet](https://github.com/rivetsoft/apps) - Open-source desktop apps for Linux written in Rust with egui, including a file manager, code editor, notes app and terminal. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
 - [ScriptBoard](https://github.com/mcxen/ScriptBoard) - Menu bar / tray dashboard driven by small scripts; one widget renders as a menu bar panel, a home card and a floating bar. Also runs on macOS, Windows and Android. 👏
 - [SessionSifu](https://github.com/tpluharik/SessionSifu) - Restores applications, documents, workspaces, and window layouts, with an optional private local visual timeline. 👏
