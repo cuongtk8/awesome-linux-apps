@@ -35,6 +35,7 @@
 - [Audacious](https://audacious-media-player.org/) Free, open souce, audio player with low resource use. 👏
 - [Audacity](https://github.com/audacity/audacity) - Free, open source, cross-platform software for recording and editing sounds. 👏
 - [Clementine](https://www.clementine-player.org/) -  A cross-platform feature-rich music player.
+- [FireVoice](https://github.com/fabwaseem/firevoice) - Offline text to speech, voice cloning, dictation and dubbing. 👏
 - [Frinika](http://www.frinika.com/) - Free, complete music workstation software.
 - [LMMS](https://github.com/LMMS/lmms) - Free cross-platform music production software. 👏
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
