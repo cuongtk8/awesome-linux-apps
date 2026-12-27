@@ -136,6 +136,7 @@
 
 - [Barrette](https://github.com/Leeevai/barrette) - Notch at the top of the screen with now playing, clipboard history, a file shelf, system stats and a launcher. 👏
 - [DIYPets](https://github.com/smresponsibilities/diypets) - Cross-platform desktop mascot engine with herds, a sprite studio, and a built-in MCP server for coding agents. 👏
+- [KuroCat](https://github.com/chanke17/KuroCat) - Pure native C++17 & GTK3/Cairo desktop keyboard pet and OBS streaming overlay with X11/Wayland (and UOS/Kylin) support, 2.5D head tracking, gamepad mode, custom skins, and plugins. 👏
 - [Rexon](https://github.com/wehrwolfmann/rexon) - Desktop environment manager: installs and switches desktops, applies themes, extensions and Wallpaper Engine live wallpapers, and customizes Steam. AppImage and packages for Arch, Debian, Ubuntu, Fedora and openSUSE. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
