@@ -286,6 +286,7 @@
 - [ScriptBoard](https://github.com/mcxen/ScriptBoard) - Menu bar / tray dashboard driven by small scripts; one widget renders as a menu bar panel, a home card and a floating bar. Also runs on macOS, Windows and Android. 👏
 - [SessionSifu](https://github.com/tpluharik/SessionSifu) - Restores applications, documents, workspaces, and window layouts, with an optional private local visual timeline. 👏
 - [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust local-voice desktop assistant for KDE Plasma Wayland with AT-SPI clicks, KWin blur, local Whisper on Vulkan GPU, and stdio MCP server. 👏
+- [SpaceMap](https://github.com/Ethan-da-Tech-Wizard/space_map) - Native C++20 and Qt 6 disk-space explorer with parallel filesystem scanning, directory summaries, and interactive treemap views. 👏
 - [Superscribe Lite](https://superscribe.io/lite) - Dictation into any app at the cursor, with speech recognized offline on the computer in 16 languages and no account. Free, closed source.
 - [TMOP](https://github.com/tekikaito/tmop) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and macOS. 👏
 - [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
