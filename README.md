@@ -210,6 +210,7 @@
 
 - [ghostwriter](https://github.com/wereturtle/ghostwriter) - Cross-platform, aesthetic, distraction-free Markdown editor. 👏
 - [Haroopad](https://github.com/rhiokim/haroopad) - The next document processor based on Markdown. 👏
+- [LeanMark](https://abooodbah.github.io/leanmark/) - Read-only Markdown viewer with offline Mermaid rendering. 👏
 - [Markdific](https://markdific.com/) - Cross-platform Markdown viewer and editor with WYSIWYG editing, autosave, multiple themes, a live split preview, and export to PDF, Word and HTML.
 - [Marktext](https://marktext.app) - Simple and Elegant Markdown Editor, focused on speed and usability. 👏
 - [MD Editor](https://mdeditor.app) - Markdown editor with Split and Preview views that notices when an AI tool changes the open file.
