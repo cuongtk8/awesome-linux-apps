@@ -50,6 +50,7 @@
 - [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) - Encrypted backup and virtual drive for S3, SFTP, WebDAV and Google Drive, with files encrypted on your computer before upload. 👏
 - [Déjà Dup](https://gitlab.gnome.org/World/deja-dup) - Simple backup tool, hides the complexity of backing up the right way and uses duplicity as the backend. 👏
 - [duplicity](http://duplicity.nongnu.org/) - Encrypted bandwidth-efficient backup using the rsync algorithm.
+- [nodh](https://github.com/uttam-gelot/nodh) - Plain-file backup CLI and desktop app in Rust with BLAKE3 verification and offline search across unplugged drives. 👏
 - [restic](https://github.com/restic/restic) - Fast, secure, efficient backup program. 👏
 - [Timeshift](http://www.teejeetech.in/p/timeshift.html) - Takes incremental snapshots of the file system at regular intervals. 👏
 
