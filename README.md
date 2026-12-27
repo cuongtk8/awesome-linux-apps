@@ -285,6 +285,7 @@
 - [SessionSifu](https://github.com/tpluharik/SessionSifu) - Restores applications, documents, workspaces, and window layouts, with an optional private local visual timeline. 👏
 - [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust local-voice desktop assistant for KDE Plasma Wayland with AT-SPI clicks, KWin blur, local Whisper on Vulkan GPU, and stdio MCP server. 👏
 - [Superscribe Lite](https://superscribe.io/lite) - Dictation into any app at the cursor, with speech recognized offline on the computer in 16 languages and no account. Free, closed source.
+- [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
 - [Upkeep](https://github.com/lcestou/upkeep) - Update manager for the apps your package manager misses: AppImages, release binaries, .deb and .rpm files, source builds and self-updating CLI tools, with restore points and automatic rollback. 👏
 - [voiceio](https://github.com/Hugo0/voiceio) - Offline voice dictation that types into the focused app on Wayland and X11, using Parakeet or Whisper on the CPU. 👏
 - [WinHarbor](https://github.com/AtsukiMC/WinHarbor) - Add Windows apps to your Linux file manager’s Open With menu using Wine. 👏
