@@ -173,6 +173,7 @@
 - [CLion](https://www.jetbrains.com/clion/) - Cross-platform IDE for C and C++.
 - [DataGrip](https://www.jetbrains.com/datagrip/) - Many databases, one tool.
 - [Eclipse](https://www.eclipse.org/) - Free, open source, written by Java and plugin architecture allows Eclipse to be extended in other languages.
+- [Elpis](https://github.com/MasihMoafi/Elpis) - Desktop and terminal apps for coding agents. Review estimated token counts by file and exclude files before sending a prompt. 👏
 - [GoLand](https://www.jetbrains.com/go/) - Cross-platform IDE built specially for Go developers.
 - [IntelliJ IDEA](https://www.jetbrains.com/idea/) - Powerful IDE for JVM languages.
 - [NetBeans](https://netbeans.org/) - Quickly and easily develop desktop, mobile, and web applications with Java.
