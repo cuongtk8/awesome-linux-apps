@@ -310,6 +310,7 @@
 
 ## Virtualization
 
+- [AQEMU](https://github.com/chronic8000/aqemu) - Qt GUI for QEMU with a VM creation wizard and 230 OS profiles. 👏
 - [Docker](https://www.docker.com/) - Powerful, performs operating-system-level virtualization. 👏
 - [Docker Machine](https://github.com/docker/machine) - Machine management for a container-centric world. 👏
 - [Glass](https://github.com/Ntarasiuk/glass) - Low-latency remote desktop for Wayland (GNOME, KDE, wlroots) and macOS, controlled from any web browser. 👏
