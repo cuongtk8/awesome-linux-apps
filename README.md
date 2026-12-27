@@ -312,6 +312,7 @@
 - [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr) - Free and open source screen recording is easy to do. 👏
 - [SMPlayer](https://www.smplayer.info/) - Free Media Player with built-in codecs.
 - [ThrowBeam](https://github.com/juracm/throwbeam) - Wireless AirPlay 2 screen mirroring, virtual display, and lossless audio sender for Linux Wayland and PipeWire. 👏
+- [TMPlayer](https://github.com/dracu-lah/TMPlayer) - Player for the videos already in your own Telegram chats that starts while they download, as an AppImage, unofficial and not affiliated with Telegram. 👏
 - [VLC](https://github.com/videolan/vlc) - Free and open source cross-platform multimedia player and framework. 👏
 
 ## Virtualization
