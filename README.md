@@ -331,6 +331,7 @@
 - [TMOP](https://github.com/tekikaito/tmop) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and macOS. 👏
 - [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
 - [Upkeep](https://github.com/lcestou/upkeep) - Update manager for the apps your package manager misses: AppImages, release binaries, .deb and .rpm files, source builds and self-updating CLI tools, with restore points and automatic rollback. 👏
+- [URnetwork](https://ur.io) - Decentralized VPN whose traffic exits through members' devices, with a desktop app for Linux. 👏
 - [vhr-bench](https://github.com/vpshostreview/vhr-vps-benchmark) - Benchmarks a Linux server's CPU, memory and 4k random disk IOPS in about a minute. 👏
 - [voiceio](https://github.com/Hugo0/voiceio) - Offline voice dictation that types into the focused app on Wayland and X11, using Parakeet or Whisper on the CPU. 👏
 - [VoiceVibe](https://voicevibe.ai/) - An AI voice assistant you can use anywhere on your computer.
