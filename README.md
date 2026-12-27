@@ -270,6 +270,7 @@
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers. 👏
 - [Leviate](https://github.com/vladpereverzyev/leviate) - Moves the mouse and 3D programs with hand gestures through the webcam or a phone, with the hand tracked on the computer. 👏
 - [Libre Calculator](https://librecalculator.com) - Topic calculators for web and desktop with worked steps, diagrams and lessons. 👏
+- [Lumela](https://github.com/mert-turkoglu/lumela) - Screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then adds background, padding and shadow. 👏
 - [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
 - [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
