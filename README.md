@@ -202,6 +202,7 @@
 - [Haroopad](https://github.com/rhiokim/haroopad) - The next document processor based on Markdown. 👏
 - [Markdific](https://markdific.com/) - Cross-platform Markdown viewer and editor with WYSIWYG editing, autosave, multiple themes, a live split preview, and export to PDF, Word and HTML.
 - [Marktext](https://marktext.app) - Simple and Elegant Markdown Editor, focused on speed and usability. 👏
+- [MD Editor](https://mdeditor.app) - Markdown editor with Split and Preview views that notices when an AI tool changes the open file.
 - [Moeditor](https://github.com/Moeditor/Moeditor) - Your all-purpose Markdown editor. 👏
 - [NoteZero](https://github.com/joenayer/notezero) - Sub-1 MiB native Rust GTK 3 Markdown/code reader and text editor with async Find-in-Files and secret masking. 👏
 - [Remarkable](https://github.com/jamiemcg/remarkable) - Open source, lightweight and powerful Markdown editor. 👏
