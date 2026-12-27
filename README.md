@@ -276,6 +276,7 @@
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
 - [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
+- [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
