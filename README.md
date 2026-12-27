@@ -259,6 +259,7 @@
 - [Konsole](https://github.com/KDE/konsole) - Terminal emulator for the K Desktop Environment. 👏
 - [MyXterm](https://github.com/adramelech/MyXterm) - SSH client and connection manager with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels and built-in RDP and VNC tabs. 👏
 - [st](https://st.suckless.org/) - Simple terminal implementation for X. 👏
+- [Termalin](https://termal.in/) - SSH client with tabs, an SFTP file manager, port forwarding and RDP/VNC, free on the desktop. Available as AppImage and Snap.
 - [Terminator](https://github.com/gnome-terminator/terminator) - Multiple terminals in one window. 👏
 - [Termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal. 👏
 - [Tilda](https://github.com/lanoxx/tilda) - Easy to configure the hotkeys and change the appearance. 👏
