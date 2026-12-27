@@ -207,6 +207,7 @@
 - [CitrusMail](https://github.com/citrusmail/citrusmail) - Mail, calendar and contacts client for any IMAP, POP3 or JMAP provider. 👏
 - [Hiri](https://www.hiri.com/) - Linux email client for Exchange and Office 365.
 - [InkMail](https://inkmail.app) - Private email client with unlimited accounts, available on Snapcraft.
+- [Mail Labs](https://protagonistlabs.app/maillabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Email client with IMAP and POP accounts in one inbox, mail kept on the computer, undo send, snooze, OpenPGP and calendar sync. 👏
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Free, open source, beautiful and fast mail client. 👏
 - [Terndesk](https://terndesk.com) - Fast, keyboard-first email client with a CLI for Gmail, Outlook and IMAP.
 - [Thunderbird](https://www.thunderbird.net) - Free email application, easy to install and customize.
