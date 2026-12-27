@@ -101,6 +101,7 @@
 - [Atom](https://github.com/atom/atom) - Hackable text editor for the 21st Century. 👏
 - [BlueFish](http://bluefish.openoffice.nl/index.html) - Powerful editor targeted towards programmers and web developers.
 - [Brackets](https://github.com/adobe/brackets) - Modern, open source text editor that understands web design. 👏
+- [Caprock](https://github.com/dspv/caprock) - Desktop app that shows Claude Code, Codex and OpenCode sessions in one window, with approvals from a phone. 👏
 - [Kakoune](https://github.com/mawww/kakoune) - Modal editor with multi selection and fewer keystroke 👏
 - [neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. 👏
 - [Oni](https://github.com/onivim/oni) - Modern Modal Editing - powered by Neovim. 👏
