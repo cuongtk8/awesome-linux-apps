@@ -276,6 +276,7 @@
 - [Tmux](https://github.com/tmux/tmux/) - Tmux is a terminal multiplexer, like screen, but much better. 👏
 - [Upterm](https://github.com/railsware/upterm) - Terminal emulator for the 21st century. 👏
 - [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) - Open-source cross-platform VPN client (Tauri/Rust) with Linux AppImage, .deb and .rpm builds, supporting sing-box/Xray, WireGuard/AmneziaWG, WARP, Psiphon and Tor. 👏
+- [Wardterm](https://wardterm.com) - SSH and SFTP client with Mosh, Telnet, a built-in code editor for remote files and an end-to-end encrypted vault for servers and keys, as an AppImage or .deb.
 - [YYLO](https://github.com/yylo-dev/yylo) - CLI for orchestrating multiple coding agents from the terminal: Kanban-ledger task state and native Git merges across agent worktrees. 👏
 
 ## Utilities
