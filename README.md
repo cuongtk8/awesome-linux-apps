@@ -248,6 +248,7 @@
 - [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown notes with wiki links, a graph view and Git, WebDAV or folder sync; opens Obsidian vaults. 👏
 - [notes](https://github.com/Standard-Unix-Notes/unix-notes) - GPG Encrypted Notes/Notebook manager for BSD/Linux👏
 - [Numen](https://github.com/jiva-studio/numen) - Notes and learning app with plain Markdown files, linked notes, a graph and spaced-repetition flashcards. 👏
+- [Rustidian](https://github.com/MasihMoafi/rustidian) - Native Markdown notebook for Linux that opens Obsidian vaults in place and shows backlinks and local graphs. 👏
 - [Simplenote](https://github.com/Automattic/simplenote-electron) - Light, clean and free. 👏
 - [Stickily](https://bravely.dev/stickily) - The dead-simple sticky note that syncs across every device you own. Text plus one file per sticki, on Mac, Windows, Linux, iPhone, Android, and the web.
 - [Tagspaces](https://github.com/tagspaces/tagspaces) - Offline, open source and data manager. 👏
