@@ -313,6 +313,7 @@
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
 - [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
+- [OmniScrobbler](https://github.com/smresponsibilities/omniscrobbler) - Source-build browser extension for local viewing and reading history, with an experimental Linux MPRIS observation script. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
 - [Prowess](https://github.com/fabwaseem/prowess) - Manages skills, MCP servers and plugins for 30 AI coding agents from a desktop app or the terminal. 👏
