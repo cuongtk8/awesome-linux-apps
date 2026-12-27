@@ -313,6 +313,7 @@
 - [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
 - [Upkeep](https://github.com/lcestou/upkeep) - Update manager for the apps your package manager misses: AppImages, release binaries, .deb and .rpm files, source builds and self-updating CLI tools, with restore points and automatic rollback. 👏
 - [voiceio](https://github.com/Hugo0/voiceio) - Offline voice dictation that types into the focused app on Wayland and X11, using Parakeet or Whisper on the CPU. 👏
+- [VoiceVibe](https://voicevibe.ai/) - An AI voice assistant you can use anywhere on your computer.
 - [WinHarbor](https://github.com/AtsukiMC/WinHarbor) - Add Windows apps to your Linux file manager’s Open With menu using Wine. 👏
 - [YazSes](https://github.com/MSKazemi/yazses) - Offline push-to-talk dictation for Linux (X11 and Wayland), macOS and Windows that types transcribed speech into the focused app, using faster-whisper on the CPU. 👏
 - [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) - Git-native task and Record store with a shell-friendly CLI: reviewable current state, append-only history, and bounded queries for coding-agent workflows. 👏
