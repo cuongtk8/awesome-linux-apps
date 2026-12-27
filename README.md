@@ -311,6 +311,7 @@
 - [WinHarbor](https://github.com/AtsukiMC/WinHarbor) - Add Windows apps to your Linux file manager’s Open With menu using Wine. 👏
 - [YazSes](https://github.com/MSKazemi/yazses) - Offline push-to-talk dictation for Linux (X11 and Wayland), macOS and Windows that types transcribed speech into the focused app, using faster-whisper on the CPU. 👏
 - [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) - Git-native task and Record store with a shell-friendly CLI: reviewable current state, append-only history, and bounded queries for coding-agent workflows. 👏
+- [Zipp](https://www.zippdesk.com/) - Low-latency 4K remote desktop for Linux desktops, with a headless agent for x86_64 and ARM64 servers, a remote terminal, and file transfer.
 
 ## Version Control
 
