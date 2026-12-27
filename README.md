@@ -186,6 +186,7 @@
 
 ## Mail
 
+- [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) - End-to-end encrypted email client with post-quantum protection, PGP, aliases and custom domains. 👏
 - [CitrusMail](https://github.com/citrusmail/citrusmail) - Mail, calendar and contacts client for any IMAP, POP3 or JMAP provider. 👏
 - [Hiri](https://www.hiri.com/) - Linux email client for Exchange and Office 365.
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Free, open source, beautiful and fast mail client. 👏
