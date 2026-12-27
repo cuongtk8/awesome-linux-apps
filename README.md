@@ -284,6 +284,7 @@
 - [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
+- [Prowess](https://github.com/fabwaseem/prowess) - Manages skills, MCP servers and plugins for 30 AI coding agents from a desktop app or the terminal. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
 - [Rivet](https://github.com/rivetsoft/apps) - Open-source desktop apps for Linux written in Rust with egui, including a file manager, code editor, notes app and terminal. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
