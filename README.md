@@ -311,6 +311,7 @@
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) - Captures both sides of online calls and transcribes them locally with Whisper, with no bot joining the call. 👏
 - [Meeting Ringer](https://meetingringer.com/) - Persistent incoming-call calendar alarm for Google Meet, Zoom, and Teams with one-click join and local schedule parsing.
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
+- [Net Labs](https://protagonistlabs.app/netlabs/?utm_source=awesome-linux-apps&utm_medium=listing&utm_campaign=growth-2026-12) - Network monitor and firewall that asks before a program connects, with a DNS filter for ads and trackers. Paid, with a 14-day free trial.
 - [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
 - [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
