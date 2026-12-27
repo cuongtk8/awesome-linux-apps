@@ -244,6 +244,7 @@
 - [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown notes with wiki links, a graph view and Git, WebDAV or folder sync; opens Obsidian vaults. 👏
 - [notes](https://github.com/Standard-Unix-Notes/unix-notes) - GPG Encrypted Notes/Notebook manager for BSD/Linux👏
 - [Numen](https://github.com/jiva-studio/numen) - Notes and learning app with plain Markdown files, linked notes, a graph and spaced-repetition flashcards. 👏
+- [Rustidian](https://github.com/MasihMoafi/rustidian) - Native Markdown notebook for Linux that opens Obsidian vaults in place and shows backlinks and local graphs. 👏
 - [Simplenote](https://github.com/Automattic/simplenote-electron) - Light, clean and free. 👏
 - [Tagspaces](https://github.com/tagspaces/tagspaces) - Offline, open source and data manager. 👏
 - [Turtl](https://github.com/turtl/desktop) - Secure and collaborative notebook. 👏
