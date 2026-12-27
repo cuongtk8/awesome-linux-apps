@@ -273,6 +273,7 @@
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers. 👏
 - [Leviate](https://github.com/vladpereverzyev/leviate) - Moves the mouse and 3D programs with hand gestures through the webcam or a phone, with the hand tracked on the computer. 👏
 - [Libre Calculator](https://librecalculator.com) - Topic calculators for web and desktop with worked steps, diagrams and lessons. 👏
+- [Linux Clinic](https://github.com/sudoRmMyLife/linux-clinic) - Linux health check and gentle cleaner in a Rust TUI, with 63 checks, a score with reasons, dry run, trash and undo. No telemetry. 👏
 - [Lumela](https://github.com/mert-turkoglu/lumela) - Screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then adds background, padding and shadow. 👏
 - [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) - Captures both sides of online calls and transcribes them locally with Whisper, with no bot joining the call. 👏
