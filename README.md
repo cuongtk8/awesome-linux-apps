@@ -254,6 +254,7 @@
 ## Office
 
 - [Deckloud Calendar](https://deckloud.com/calendar/) - Offline-capable calendar and tasks app for Nextcloud and other CalDAV servers, available as a tar.gz installer or Flatpak.
+- [LeanBook](https://abooodbah.github.io/leanbook/) - Read-only EPUB reader with no library and no account. 👏
 - [LibreOffice](https://www.libreoffice.org/) - Best free office suite in the Linux community. 👏
 - [Malferma Libro](https://github.com/gagafes/malferma-libro) - GTK4/libadwaita ebook reader with a local library, OPDS catalogs, and support for EPUB, FB2, PDF, DjVu and CBZ. 👏
 - [OpenOffice](https://www.openoffice.org/) - The free and open productive suite. 👏
