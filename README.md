@@ -215,6 +215,7 @@
 - [Haroopad](https://github.com/rhiokim/haroopad) - The next document processor based on Markdown. 👏
 - [LeanMark](https://abooodbah.github.io/leanmark/) - Read-only Markdown viewer with offline Mermaid rendering. 👏
 - [Markdific](https://markdific.com/) - Cross-platform Markdown viewer and editor with WYSIWYG editing, autosave, multiple themes, a live split preview, and export to PDF, Word and HTML.
+- [Markdly](https://bravely.dev/markdly) - Native markdown editor for Mac, Windows, Linux, iPhone, iPad and Android, with Word, EPUB, PDF and slide export.
 - [Marktext](https://marktext.app) - Simple and Elegant Markdown Editor, focused on speed and usability. 👏
 - [MD Editor](https://mdeditor.app) - Markdown editor with Split and Preview views that notices when an AI tool changes the open file.
 - [Moeditor](https://github.com/Moeditor/Moeditor) - Your all-purpose Markdown editor. 👏
