@@ -35,9 +35,11 @@
 - [Audacious](https://audacious-media-player.org/) Free, open souce, audio player with low resource use. 👏
 - [Audacity](https://github.com/audacity/audacity) - Free, open source, cross-platform software for recording and editing sounds. 👏
 - [Clementine](https://www.clementine-player.org/) -  A cross-platform feature-rich music player.
+- [FireVoice](https://github.com/fabwaseem/firevoice) - Offline text to speech, voice cloning, dictation and dubbing. 👏
 - [Frinika](http://www.frinika.com/) - Free, complete music workstation software.
 - [LMMS](https://github.com/LMMS/lmms) - Free cross-platform music production software. 👏
 - [Ocenaudio](http://www.ocenaudio.com/) - Easy, fast and powerful audio editor.
+- [Pinna](https://github.com/saiv0n/pinna) - Battery, noise control and settings for AirPods, with a tray icon and a high quality mic for calls. 👏
 
 ## Backup
 
@@ -46,8 +48,10 @@
 - [backup](https://github.com/backup/backup) - Powerful backup tool distributed using RubyGems. 👏
 - [BackupPC](https://github.com/backuppc/backuppc) - High-performance, enterprise-grade system for backing up to a server's disk. 👏
 - [bup](https://github.com/bup/bup) - Efficient backup system, provide fast incremental saves and global deduplication. 👏
+- [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) - Encrypted backup and virtual drive for S3, SFTP, WebDAV and Google Drive, with files encrypted on your computer before upload. 👏
 - [Déjà Dup](https://gitlab.gnome.org/World/deja-dup) - Simple backup tool, hides the complexity of backing up the right way and uses duplicity as the backend. 👏
 - [duplicity](http://duplicity.nongnu.org/) - Encrypted bandwidth-efficient backup using the rsync algorithm.
+- [nodh](https://github.com/uttam-gelot/nodh) - Plain-file backup CLI and desktop app in Rust with BLAKE3 verification and offline search across unplugged drives. 👏
 - [restic](https://github.com/restic/restic) - Fast, secure, efficient backup program. 👏
 - [Timeshift](http://www.teejeetech.in/p/timeshift.html) - Takes incremental snapshots of the file system at regular intervals. 👏
 
@@ -56,6 +60,7 @@
 - [Brave](https://brave.com/) - Secure, fast and private web browser with Adblocker.
 - [Chrome](https://www.google.com/chrome/) - Fast, simple and secure browser by Google.
 - [Chromium](https://github.com/chromium/chromium) - Open source, safer, faster and more stable way for all Internet users. 👏
+- [Donut Browser](https://donutbrowser.com) - Anti-detect browser with unlimited private profiles on your disk, each with its own fingerprint, cookies and proxy. No account, no telemetry. 👏
 - [Edge](https://www.microsoftedgeinsider.com/en-us/download?platform=linux-deb) - Fast and secure browser by Microsoft.
 - [Firefox](https://www.mozilla.org/en-US/firefox/) - Fast, lightweight and powerfully private web browser.
 - [Midori](https://www.midori-browser.org/) - Lightweight, fast and free web browser.
@@ -93,6 +98,7 @@
 - [NextCloud](https://nextcloud.com) - Free, open source cloud storage and collaboration platform.
 - [pCloud](https://www.pcloud.com) - Secure online storage from Switzerland.
 - [insync](https://www.insynchq.com/) - Google Drive and OneDrive file syncing
+- [Skykeep](https://github.com/YashwanthKamireddi/Skykeep) - iCloud Drive, Photos, Notes, Reminders, Calendar and Contacts as desktop apps. 👏
 - [Terrabox](https://www.terabox.com/) - Get free cloud storage 1024GB. 
 
 ## Code Editors
@@ -100,11 +106,13 @@
 - [Atom](https://github.com/atom/atom) - Hackable text editor for the 21st Century. 👏
 - [BlueFish](http://bluefish.openoffice.nl/index.html) - Powerful editor targeted towards programmers and web developers.
 - [Brackets](https://github.com/adobe/brackets) - Modern, open source text editor that understands web design. 👏
+- [Caprock](https://github.com/dspv/caprock) - Desktop app that shows Claude Code, Codex and OpenCode sessions in one window, with approvals from a phone. 👏
 - [Kakoune](https://github.com/mawww/kakoune) - Modal editor with multi selection and fewer keystroke 👏
 - [neovim](https://github.com/neovim/neovim) - Vim-fork focused on extensibility and usability. 👏
 - [Oni](https://github.com/onivim/oni) - Modern Modal Editing - powered by Neovim. 👏
 - [Oni2](https://github.com/onivim/oni2) - Native, lightweight modal code editor. 👏
 - [Sublime Text](https://www.sublimetext.com/) - Sophisticated text editor for code, markup and prose.
+- [Textida](https://github.com/nks-hub/textida) - Opens files larger than RAM; has hex, tree, table and Markdown views. 👏
 - [Vim](https://github.com/vim/vim) - Greatly improved version of the good old UNIX editor Vi. 👏
 - [Visual Studio Code](https://github.com/Microsoft/vscode) - Free, open source, powerful and runs everywhere. 👏
 - [Zed](https://zed.dev/) - Fast, modern & open source code editor with focus on performance. 👏
@@ -126,6 +134,7 @@
 
 ## Desktop Customization
 
+- [Barrette](https://github.com/Leeevai/barrette) - Notch at the top of the screen with now playing, clipboard history, a file shelf, system stats and a launcher. 👏
 - [Rexon](https://github.com/wehrwolfmann/rexon) - Desktop environment manager: installs and switches desktops, applies themes, extensions and Wallpaper Engine live wallpapers, and customizes Steam. AppImage and packages for Arch, Debian, Ubuntu, Fedora and openSUSE. 👏
 - [Velora Desktop](https://github.com/Anuppaul/velora-desktop) - GNOME Shell 50 extension that applies a Liquid Glass material to native Shell surfaces and adds a radial launcher and Spotlight-style app search. 👏
 
@@ -143,6 +152,7 @@
 ## Health
 
 - [UpSit](https://github.com/aykhanstoic/superposture) - Tracks sitting posture from the webcam using an on-device ML model and nudges you when you slouch; nothing is ever uploaded. 👏
+- [Yonder](https://github.com/RMoura98/yonder) - Break reminder for the 20-20-20 rule with a calm full-screen break, posture and blink reminders and smart pause during calls. 👏
 
 ## IDEs
 
@@ -156,6 +166,7 @@
 - [NetBeans](https://netbeans.org/) - Quickly and easily develop desktop, mobile, and web applications with Java.
 - [PyCharm](https://www.jetbrains.com/pycharm/) - Powerful Python IDE for Professional Developers.
 - [Rider](https://www.jetbrains.com/rider/) - Fast and powerful cross-platform .NET IDE.
+- [Trek](https://github.com/dokyit/Trek) - Native desktop app that runs coding agents such as Claude Code, Codex and OpenCode, and local models through Ollama or LM Studio, from one inbox, with per-turn diffs and undo, git worktrees, an editor and a terminal. The Linux build is a preview, as .deb and AppImage. 👏
 - [WebStorm](https://www.jetbrains.com/webstorm/) - The powerful IDE for modern JavaScript development.
 
 ## Image Editors
@@ -176,6 +187,8 @@
 
 ## Mail
 
+- [Aster Mail](https://github.com/Aster-Privacy/Aster-Mail) - End-to-end encrypted email client with post-quantum protection, PGP, aliases and custom domains. 👏
+- [CitrusMail](https://github.com/citrusmail/citrusmail) - Mail, calendar and contacts client for any IMAP, POP3 or JMAP provider. 👏
 - [Hiri](https://www.hiri.com/) - Linux email client for Exchange and Office 365.
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Free, open source, beautiful and fast mail client. 👏
 - [Thunderbird](https://www.thunderbird.net) - Free email application, easy to install and customize.
@@ -187,6 +200,7 @@
 - [Markdific](https://markdific.com/) - Cross-platform Markdown viewer and editor with WYSIWYG editing, autosave, multiple themes, a live split preview, and export to PDF, Word and HTML.
 - [Marktext](https://marktext.app) - Simple and Elegant Markdown Editor, focused on speed and usability. 👏
 - [Moeditor](https://github.com/Moeditor/Moeditor) - Your all-purpose Markdown editor. 👏
+- [NoteZero](https://github.com/joenayer/notezero) - Sub-1 MiB native Rust GTK 3 Markdown/code reader and text editor with async Find-in-Files and secret masking. 👏
 - [Remarkable](https://github.com/jamiemcg/remarkable) - Open source, lightweight and powerful Markdown editor. 👏
 - [ReText](https://github.com/retext-project/retext) - Simple but powerful editor for Markdown and reStructuredText. 👏
 - [Typora](https://typora.io) - Truly minimal Markdown editor featuring seamless live preview. 
@@ -199,13 +213,19 @@
 - [cmus](https://github.com/cmus/cmus) - Small, fast and powerful console music player for Unix-like operating systems. 👏
 - [ocp](https://github.com/mywave82/opencubicplayer) - Music visualizer for various tracked music formats, chiptunes and other formats related to demoscene. 👏
 - [Lollypop](https://gitlab.gnome.org/World/lollypop/) - Modern music player for GNOME. 👏
+- [miniam](https://github.com/Wian1977/miniam) - Plays Apple Music in the terminal with true-color album art and a live spectrum. 👏
 - [Rhythmbox](https://github.com/GNOME/rhythmbox) - Music playing application for GNOME. 👏
+- [Zenith](https://github.com/tonieninja/zenith-player) - Unofficial YouTube Music player with synced lyrics, a 15-band equalizer and offline downloads. 👏
+- [ZeroLog Music](https://github.com/ZerologCH/native-music-player) - Native Rust music player supporting local audio libraries, internet radio, and OpenSubsonic, Jellyfin, and Plex servers. 👏
 
 ## Notes
 
 - [Boostnote](https://github.com/BoostIO/Boostnote) - Intuitive and stylish note taking tool for developers. 👏
+- [Koru](https://github.com/koruworks/mono) - Local-first notes and docs workspace written in Rust, with peer-to-peer device sync and a nightly Linux build. 👏
 - [Laverna](https://github.com/Laverna/laverna) - Keep your notes private. 👏
+- [Noteriv](https://github.com/thejacedev/Noteriv) - Markdown notes with wiki links, a graph view and Git, WebDAV or folder sync; opens Obsidian vaults. 👏
 - [notes](https://github.com/Standard-Unix-Notes/unix-notes) - GPG Encrypted Notes/Notebook manager for BSD/Linux👏
+- [Numen](https://github.com/jiva-studio/numen) - Notes and learning app with plain Markdown files, linked notes, a graph and spaced-repetition flashcards. 👏
 - [Simplenote](https://github.com/Automattic/simplenote-electron) - Light, clean and free. 👏
 - [Tagspaces](https://github.com/tagspaces/tagspaces) - Offline, open source and data manager. 👏
 - [Turtl](https://github.com/turtl/desktop) - Secure and collaborative notebook. 👏
@@ -216,6 +236,7 @@
 ## Office
 
 - [LibreOffice](https://www.libreoffice.org/) - Best free office suite in the Linux community. 👏
+- [Malferma Libro](https://github.com/gagafes/malferma-libro) - GTK4/libadwaita ebook reader with a local library, OPDS catalogs, and support for EPUB, FB2, PDF, DjVu and CBZ. 👏
 - [OpenOffice](https://www.openoffice.org/) - The free and open productive suite. 👏
 - [WPS Office](https://www.wps.com/en-US/office/linux/) - Beautiful, faster, lightweight and offers modern slick user interface.
 
@@ -223,10 +244,12 @@
 
 - [Alacritty](https://github.com/jwilm/alacritty) - Cross-platform, GPU-accelerated terminal emulator. 👏
 - [Certificate Ripper](https://github.com/Hakky54/certificate-ripper) - A CLI tool to extract server certificates from a URL. 👏
+- [Cyberdog](https://github.com/pickywawa/cyberdog) - SSH/SFTP client with a built-in terminal, a server health dashboard and FTP, S3 and WebDAV support. 👏
 - [Fzf command-line fuzzy finder](https://github.com/junegunn/fzf) - General-purpose command-line fuzzy finder that makes searching in history way easier. 👏
 - [Hyper](https://github.com/zeit/hyper) - Terminal built on web technologies. 👏
 - [Kitty](https://github.com/kovidgoyal/kitty) - Fast, feature-rich, cross-platform, GPU based terminal. 👏
 - [Konsole](https://github.com/KDE/konsole) - Terminal emulator for the K Desktop Environment. 👏
+- [MyXterm](https://github.com/adramelech/MyXterm) - SSH client and connection manager with tabbed SSH, Telnet and serial terminals, an SFTP panel, tunnels and built-in RDP and VNC tabs. 👏
 - [st](https://st.suckless.org/) - Simple terminal implementation for X. 👏
 - [Terminator](https://github.com/gnome-terminator/terminator) - Multiple terminals in one window. 👏
 - [Termite](https://github.com/thestinger/termite) - A keyboard-centric VTE-based terminal. 👏
@@ -234,20 +257,42 @@
 - [Tilix](https://github.com/gnunn1/tilix/) - Tiling terminal emulator using GTK+ 3. 👏
 - [Tmux](https://github.com/tmux/tmux/) - Tmux is a terminal multiplexer, like screen, but much better. 👏
 - [Upterm](https://github.com/railsware/upterm) - Terminal emulator for the 21st century. 👏
+- [Veloce Desktop](https://github.com/frank-vpl/Veloce-Desktop) - Open-source cross-platform VPN client (Tauri/Rust) with Linux AppImage, .deb and .rpm builds, supporting sing-box/Xray, WireGuard/AmneziaWG, WARP, Psiphon and Tor. 👏
 - [YYLO](https://github.com/yylo-dev/yylo) - CLI for orchestrating multiple coding agents from the terminal: Kanban-ledger task state and native Git merges across agent worktrees. 👏
 
 ## Utilities
 
+- [Anki Miner](https://github.com/0xzerolight/anki_miner) - Desktop app for automated Anki language vocabulary card creation from video, audio, manga and books, in 32 languages. 👏
+- [Blind Pew](https://github.com/gagafes/blind-pew) - Offline multilingual IBus transliteration switcher for Linux desktops, with F12 toggle and QWERTY/QWERTZ support. 👏
+- [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven mouse pointer navigation using on-screen grids and Vim-style movement, with experimental X11 support. 👏
 - [CrossMacro](https://github.com/alper-han/CrossMacro) - Cross-platform mouse and keyboard macro recorder, player, editor, and text expansion tool with Wayland and X11 support. 👏
 - [Cursay](https://github.com/shadoprizm/cursay) - Local-first push-to-talk dictation for Ubuntu that pastes transcribed speech into the active app. 👏
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
+- [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers. 👏
 - [Leviate](https://github.com/vladpereverzyev/leviate) - Moves the mouse and 3D programs with hand gestures through the webcam or a phone, with the hand tracked on the computer. 👏
 - [Libre Calculator](https://librecalculator.com) - Topic calculators for web and desktop with worked steps, diagrams and lessons. 👏
+- [Lumela](https://github.com/mert-turkoglu/lumela) - Screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then adds background, padding and shadow. 👏
+- [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
+- [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) - Captures both sides of online calls and transcribes them locally with Whisper, with no bot joining the call. 👏
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
+- [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
 - [Noctis](https://noctis.c0nn3ct.info/) - Chrome extension that routes browser traffic through your own VLESS, Trojan, Shadowsocks, Hysteria2, TUIC, or WireGuard servers, driven by a local sing-box, Xray, or mihomo core.
+- [Off Grid AI](https://github.com/off-grid-ai/OGAD) - Private on-device AI for chat, image generation and voice, with a local OpenAI-compatible API. AppImage and .deb available. 👏
+- [OmegaStar](https://github.com/itsfutsy/OmegaStar) - Desktop app for building AI agents to do routine work, such as a weekly report. Describe who you'd hire and teach them in conversation. Setup needs Claude Code, and agents can then run on Claude Code or Codex. 👏
 - [OpenTypeless](https://github.com/tover0314-w/opentypeless) - Cross-platform AI voice typing app that turns speech into polished text in any app. 👏
+- [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
+- [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
+- [ScriptBoard](https://github.com/mcxen/ScriptBoard) - Menu bar / tray dashboard driven by small scripts; one widget renders as a menu bar panel, a home card and a floating bar. Also runs on macOS, Windows and Android. 👏
 - [SessionSifu](https://github.com/tpluharik/SessionSifu) - Restores applications, documents, workspaces, and window layouts, with an optional private local visual timeline. 👏
+- [Skydive Linux](https://github.com/omerdeb/skydive-linux) - Native Rust local-voice desktop assistant for KDE Plasma Wayland with AT-SPI clicks, KWin blur, local Whisper on Vulkan GPU, and stdio MCP server. 👏
+- [Superscribe Lite](https://superscribe.io/lite) - Dictation into any app at the cursor, with speech recognized offline on the computer in 16 languages and no account. Free, closed source.
+- [TMOP](https://github.com/tekikaito/tmop) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and macOS. 👏
+- [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
+- [Upkeep](https://github.com/lcestou/upkeep) - Update manager for the apps your package manager misses: AppImages, release binaries, .deb and .rpm files, source builds and self-updating CLI tools, with restore points and automatic rollback. 👏
+- [voiceio](https://github.com/Hugo0/voiceio) - Offline voice dictation that types into the focused app on Wayland and X11, using Parakeet or Whisper on the CPU. 👏
+- [WinHarbor](https://github.com/AtsukiMC/WinHarbor) - Add Windows apps to your Linux file manager’s Open With menu using Wine. 👏
+- [YazSes](https://github.com/MSKazemi/yazses) - Offline push-to-talk dictation for Linux (X11 and Wayland), macOS and Windows that types transcribed speech into the focused app, using faster-whisper on the CPU. 👏
 - [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) - Git-native task and Record store with a shell-friendly CLI: reviewable current state, append-only history, and bounded queries for coding-agent workflows. 👏
 
 ## Version Control
@@ -268,18 +313,24 @@
 
 - [Arroxy](https://github.com/antonio-orionus/Arroxy) - Video and audio downloader for YouTube and other yt-dlp-supported sites, distributed as AppImage, Flatpak and tar.gz. 👏
 - [Bomi](https://bomi-player.github.io/) - Powerful and Easy-to-use multimedia player. 👏
+- [Klap](https://github.com/archcorsair/klap) - Record and trim short, silent screen clips on KDE Plasma Wayland and copy or save them as MP4 files. 👏
 - [Kodi](https://github.com/xbmc/xbmc) - Free and open source media player application. 👏
 - [Miro](https://github.com/pculture/miro) - Beautiful, open-source music and video player that lets you break free! 👏
 - [mpv](https://github.com/mpv-player/mpv) - Free, open source, and cross-platform media player. 👏
 - [OBS Studio](https://github.com/obsproject/obs-studio) - Free and open source software for video recording and live streaming. 👏
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Media player for local files, NAS, Plex, Jellyfin and Emby, available as a Linux x86_64 AppImage.
 - [SimpleScreenRecorder](https://github.com/MaartenBaert/ssr) - Free and open source screen recording is easy to do. 👏
 - [SMPlayer](https://www.smplayer.info/) - Free Media Player with built-in codecs.
+- [ThrowBeam](https://github.com/juracm/throwbeam) - Wireless AirPlay 2 screen mirroring, virtual display, and lossless audio sender for Linux Wayland and PipeWire. 👏
+- [TMPlayer](https://github.com/dracu-lah/TMPlayer) - Player for the videos already in your own Telegram chats that starts while they download, as an AppImage, unofficial and not affiliated with Telegram. 👏
 - [VLC](https://github.com/videolan/vlc) - Free and open source cross-platform multimedia player and framework. 👏
 
 ## Virtualization
 
+- [AQEMU](https://github.com/chronic8000/aqemu) - Qt GUI for QEMU with a VM creation wizard and 230 OS profiles. 👏
 - [Docker](https://www.docker.com/) - Powerful, performs operating-system-level virtualization. 👏
 - [Docker Machine](https://github.com/docker/machine) - Machine management for a container-centric world. 👏
+- [Glass](https://github.com/Ntarasiuk/glass) - Low-latency remote desktop for Wayland (GNOME, KDE, wlroots) and macOS, controlled from any web browser. 👏
 - [Gnome Boxes](https://gitlab.gnome.org/GNOME/gnome-boxes) - Easy to view, access, and manage remote and virtual systems. 👏
 - [QEMU](https://github.com/qemu/qemu) - Generic and open source machine emulator and virtualizer. 👏
 - [UCS Virtual Machine Manager](https://www.univention.com/products/ucs/functions/virtualization-uvmm/) - Linux VM management tool for Linux, which specializes in working with cloud VMs, clusters, and other enterprise-level virtual systems.
