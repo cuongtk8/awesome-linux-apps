@@ -98,6 +98,7 @@
 ## Cloud Storage
 
 - [Dropbox](https://www.dropbox.com) - The best cloud services on Linux.
+- [DucksDrive](https://github.com/Patopatetico2-lab/ducksdrive) - Free PySide6 (Qt6) system tray GUI for mounting Google Drive, OneDrive, Proton Drive, S3/R2, SMB, and rclone crypt vaults via FUSE3. 👏
 - [Files.fm Sync](https://files.fm) - Desktop client that keeps local folders continuously synchronized with your Files.fm account. 👏
 - [Google Drive](https://drive.google.com) - Powerful cloud services by Google.
 - [Mega](https://mega.io/start) - Powerful and Secure Coud Storage.
