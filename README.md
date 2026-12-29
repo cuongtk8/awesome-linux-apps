@@ -335,6 +335,7 @@
 - [Superscribe Lite](https://superscribe.io/lite) - Dictation into any app at the cursor, with speech recognized offline on the computer in 16 languages and no account. Free, closed source.
 - [Terminal Tags](https://bravely.dev/terminaltags) - Menu-bar and tray app that puts a colored, named tag on the top edge of any window you pick, so identical terminal windows are easy to tell apart.
 - [TMOP](https://github.com/tekikaito/tmop) - Task manager and system monitor with CPU, memory, disk and network graphs and process management; also runs on Windows and macOS. 👏
+- [Trace Engine](https://github.com/YourTraceApps/trace-engine) - Connects your Linux, Mac and Windows computers, so apps and AI models can run on whichever one is free. 👏
 - [TuxTalk](https://github.com/ronb1964/TuxTalk) - Offline hold-to-talk dictation that types what you say into any app, on Wayland and X11. 👏
 - [Upkeep](https://github.com/lcestou/upkeep) - Update manager for the apps your package manager misses: AppImages, release binaries, .deb and .rpm files, source builds and self-updating CLI tools, with restore points and automatic rollback. 👏
 - [URnetwork](https://ur.io) - Decentralized VPN whose traffic exits through members' devices, with a desktop app for Linux. 👏
