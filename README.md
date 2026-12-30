@@ -300,6 +300,7 @@
 - [Cron Labs](https://protagonistlabs.app/cronlabs/) - Job scheduler with time, file, e-mail and webhook triggers, a visual flow editor, a web interface and a run history. Paid, with a 14-day free trial.
 - [CrossMacro](https://github.com/alper-han/CrossMacro) - Cross-platform mouse and keyboard macro recorder, player, editor, and text expansion tool with Wayland and X11 support. 👏
 - [Cursay](https://github.com/shadoprizm/cursay) - Local-first push-to-talk dictation for Ubuntu that pastes transcribed speech into the active app. 👏
+- [DevLinger](https://github.com/andre-lmarinho/dev.linger) - Tray app that shows the dev servers and Docker containers still running after you close your editor, and stops them by project. 👏
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers. 👏
 - [Galaxy Buds Ubuntu Switcher](https://github.com/pulkitmundra/galaxy-buds-ubuntu) - GNOME Quick Settings switcher, live battery monitor, A2DP/HFP toggle, and Android call auto-handoff for Samsung Galaxy Buds. 👏
