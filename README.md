@@ -303,6 +303,7 @@
 - [EXIF Hound](https://github.com/minimallyexceptional/exif-hound) - Inspect image EXIF metadata locally, map GPS-tagged photos, import KML and export CSV/JSON. 👏
 - [Frink](https://github.com/benord-labs/frink) - Desktop-first, open-source (MIT) application for running parallel agents, and multi-step custom workflows triggered by schedules, webhooks or events from tools like Linear and Sentry, across your already-used providers. 👏
 - [Galaxy Buds Ubuntu Switcher](https://github.com/pulkitmundra/galaxy-buds-ubuntu) - GNOME Quick Settings switcher, live battery monitor, A2DP/HFP toggle, and Android call auto-handoff for Samsung Galaxy Buds. 👏
+- [GlanceAgent](https://github.com/tsvlgd/glanceagent) - GNOME extension that shows in the top bar which AI coding agent is working, waiting for you, done or failed. Supports Claude Code and OpenCode. 👏
 - [Kanban Pro](https://goodguyapps.com/) - Local-first Markdown project manager (free AppImage) where every task is a Markdown file, with Board, List, Calendar, Gantt and Docs views, terminals for AI coding agents and a `kp` CLI.
 - [LeanRows](https://abooodbah.github.io/leanrows/) - Viewer for very large CSV, JSONL and log files (Linux build is a preview). 👏
 - [Leviate](https://github.com/vladpereverzyev/leviate) - Moves the mouse and 3D programs with hand gestures through the webcam or a phone, with the hand tracked on the computer. 👏
