@@ -295,6 +295,7 @@
 - [Blind Pew](https://github.com/gagafes/blind-pew) - Offline multilingual IBus transliteration switcher for Linux desktops, with F12 toggle and QWERTY/QWERTZ support. 👏
 - [Casama](https://casama.ai) - AI teammates that work on sandboxed computers you can watch and take over, asking before risky actions. Open-source Linux app and safety rules, closed server engine, free plan. 👏
 - [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven mouse pointer navigation using on-screen grids and Vim-style movement, with experimental X11 support. 👏
+- [Compose Check](https://github.com/motsell/compose-check) - Offline Node.js CLI and browser checker that compares normalized Docker Compose JSON snapshots for volume, host-path, and dependency migration risks before moving a Linux service. 👏
 - [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server for headless shell, filesystem, PTY, AT-SPI2/Wayland desktop, and signed-in Chrome automation. 👏
 - [Crabby](https://crabbyfiles.com/) - Pre-release suite of 19 core desktop apps in pure Rust on its own UI engine, no webview or telemetry; unsigned, per-app gaps documented. 👏
 - [Cron Labs](https://protagonistlabs.app/cronlabs/) - Job scheduler with time, file, e-mail and webhook triggers, a visual flow editor, a web interface and a run history. Paid, with a 14-day free trial.
