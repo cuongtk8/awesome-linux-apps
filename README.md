@@ -312,6 +312,7 @@
 - [Mallette](https://github.com/Colligatio-org/Mallette) - Offline developer toolbox for Linux with JSON formatting, regex testing, hashing, Base64 and timestamp conversion. 👏
 - [Meeting Recorder](https://github.com/mrmartin/meeting-recorder) - Captures both sides of online calls and transcribes them locally with Whisper, with no bot joining the call. 👏
 - [Meeting Ringer](https://meetingringer.com/) - Persistent incoming-call calendar alarm for Google Meet, Zoom, and Teams with one-click join and local schedule parsing.
+- [Mothlight](https://github.com/k1yr5/mothlight) - Single-file, zero-dependency Node.js server inspection UI for live logs, listening ports, processes, resource usage, and read-only SQLite browsing. 👏
 - [Mount Medic](https://github.com/aakashH242/mount-medic) - Diagnoses NTFS mount failures and offers limited, permission-controlled repairs on Linux. 👏
 - [Net Labs](https://protagonistlabs.app/netlabs/) - Network monitor and firewall that asks before a program connects, with a DNS filter for ads and trackers. Paid, with a 14-day free trial.
 - [NexQ](https://github.com/naxhq/NexQ) - Meeting assistant that transcribes both sides of a call live with no bot joining, using local models or your own AI provider. The Linux build is in beta. 👏
