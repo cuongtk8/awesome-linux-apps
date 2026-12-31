@@ -325,7 +325,7 @@
 - [Prism](https://github.com/FortoGraphy/prism-download-manager) - Multi-connection download manager with crash-safe resume, browser capture, video and torrent downloads, shipped as .deb, .rpm and AppImage. 👏
 - [Prowess](https://github.com/fabwaseem/prowess) - Manages skills, MCP servers and plugins for 30 AI coding agents from a desktop app or the terminal. 👏
 - [Proxy Workbench](https://proxyworkbench.com/) - Free VPN and free proxies in one app; finds and checks public servers locally, with Linux AppImages for x86_64 and ARM64. 👏
-- [Remio Remote Desktop](https://remio.net/download) - Free remote desktop host: control this Linux computer from an iPhone, iPad, Android device, Mac or Windows PC, end-to-end encrypted.
+- [Remio Remote Desktop](https://remio.net/download) - Free remote desktop, both ways: control this Linux computer from a phone, tablet or PC, or open a Mac, Windows or Linux computer from it, end-to-end encrypted.
 - [Rivet](https://github.com/rivetsoft/apps) - Open-source desktop apps for Linux written in Rust with egui, including a file manager, code editor, notes app and terminal. 👏
 - [Screenpipe](https://github.com/screenpipe/screenpipe) - Searchable screen text and audio history for recall and AI context via a local API and MCP. Linux AppImage and source builds available; source-available under the Screenpipe Commercial License.
 - [ScriptBoard](https://github.com/mcxen/ScriptBoard) - Menu bar / tray dashboard driven by small scripts; one widget renders as a menu bar panel, a home card and a floating bar. Also runs on macOS, Windows and Android. 👏
