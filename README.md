@@ -355,6 +355,7 @@
 - [Git Cola](https://github.com/git-cola/git-cola) - Powerful Git GUI with a slick and intuitive user interface. 👏
 - [Git Extensions](https://github.com/gitextensions/gitextensions) - Standalone UI tool for managing git repositories. 👏
 - [Git Horizon](https://www.cycligent.com/git-tool) - Cross-platform, Actionable, Graphical Git Dashboard.
+- [Git Light](https://github.com/ftuyama/git-light) - Open-source desktop Git client with a commit graph, staging, interactive rebase and a three-way conflict workspace. 👏
 - [GitKraken](https://www.gitkraken.com/) - Git client with efficiency, elegance and reliability.
 - [GitSquid](https://gitsquid.dev/) - Cross-platform Git GUI client with visual commit graph and per-line staging.
 - [SmartGit](https://www.syntevo.com/smartgit/) - Graphical Git client with support for SVN and Pull Requests for GitHub and Bitbucket.
