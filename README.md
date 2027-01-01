@@ -60,6 +60,7 @@
 
 ## Browser
 
+- [bloodbrowser](https://github.com/santhoshkammari/bloodbrowser) - Web browser for Linux with built-in ad blocking, based on Hemoglobin. 👏
 - [Brave](https://brave.com/) - Secure, fast and private web browser with Adblocker.
 - [Chrome](https://www.google.com/chrome/) - Fast, simple and secure browser by Google.
 - [Chromium](https://github.com/chromium/chromium) - Open source, safer, faster and more stable way for all Internet users. 👏
