@@ -258,6 +258,7 @@
 
 ## Office
 
+- [Bloodsheet](https://github.com/santhoshkammari/bloodsheet) - Native Linux spreadsheet that opens CSV, XLSX and Parquet files. 👏
 - [Deckloud Calendar](https://deckloud.com/calendar/) - Offline-capable calendar and tasks app for Nextcloud and other CalDAV servers, available as a tar.gz installer or Flatpak.
 - [LeanBook](https://abooodbah.github.io/leanbook/) - Read-only EPUB reader with no library and no account. 👏
 - [LeanDoc](https://abooodbah.github.io/leandoc/) - Read-only Word (.docx) viewer that works without an office suite. 👏
