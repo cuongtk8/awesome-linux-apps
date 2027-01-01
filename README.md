@@ -292,6 +292,7 @@
 ## Utilities
 
 - [Anki Miner](https://github.com/0xzerolight/anki_miner) - Desktop app for automated Anki language vocabulary card creation from video, audio, manga and books, in 32 languages. 👏
+- [Athena](https://github.com/Lakshay-bleh/Athena) - Grab a window with your hand in front of the camera and drop it on an Android phone. Early version. 👏
 - [Blind Pew](https://github.com/gagafes/blind-pew) - Offline multilingual IBus transliteration switcher for Linux desktops, with F12 toggle and QWERTY/QWERTZ support. 👏
 - [Casama](https://casama.ai) - AI teammates that work on sandboxed computers you can watch and take over, asking before risky actions. Open-source Linux app and safety rules, closed server engine, free plan. 👏
 - [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven mouse pointer navigation using on-screen grids and Vim-style movement, with experimental X11 support. 👏
