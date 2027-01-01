@@ -293,6 +293,7 @@
 
 - [Anki Miner](https://github.com/0xzerolight/anki_miner) - Desktop app for automated Anki language vocabulary card creation from video, audio, manga and books, in 32 languages. 👏
 - [Blind Pew](https://github.com/gagafes/blind-pew) - Offline multilingual IBus transliteration switcher for Linux desktops, with F12 toggle and QWERTY/QWERTZ support. 👏
+- [Bloodtalk](https://github.com/santhoshkammari/bloodtalk) - Offline English push-to-talk dictation for Linux on X11, with speech recognition on the CPU. 👏
 - [Casama](https://casama.ai) - AI teammates that work on sandboxed computers you can watch and take over, asking before risky actions. Open-source Linux app and safety rules, closed server engine, free plan. 👏
 - [Clickless](https://github.com/smresponsibilities/clickless) - Keyboard-driven mouse pointer navigation using on-screen grids and Vim-style movement, with experimental X11 support. 👏
 - [Computer Use Mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server for headless shell, filesystem, PTY, AT-SPI2/Wayland desktop, and signed-in Chrome automation. 👏
