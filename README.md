@@ -367,6 +367,7 @@
 - [Arroxy](https://github.com/antonio-orionus/Arroxy) - Video and audio downloader for YouTube and other yt-dlp-supported sites, distributed as AppImage, Flatpak and tar.gz. 👏
 - [Bomi](https://bomi-player.github.io/) - Powerful and Easy-to-use multimedia player. 👏
 - [Crunchyroll Ubuntu Desktop](https://github.com/pulkitmundra/crunchyroll-ubuntu-desktop) - Unofficial Crunchyroll desktop and HTPC client for Linux with Widevine DRM, custom lists, auto-skip HUD, and picture-in-picture mini-player. 👏
+- [Glide](https://github.com/CoderPiyush07/glide) - Screen recorder and editor with auto-zoom on clicks, smoothed cursor and offline captions; Linux AppImage in beta. 👏
 - [Klap](https://github.com/archcorsair/klap) - Record and trim short, silent screen clips on KDE Plasma Wayland and copy or save them as MP4 files. 👏
 - [Kodi](https://github.com/xbmc/xbmc) - Free and open source media player application. 👏
 - [Miro](https://github.com/pculture/miro) - Beautiful, open-source music and video player that lets you break free! 👏
